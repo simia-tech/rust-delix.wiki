@@ -1,0 +1,3 @@
+# Concept
+
+The purpose of the delix project is to create a communication network for micro-services. The delix nodes connect to a master-less network that handles _encryption_, _authentication_, _load-balancing_ and _availability_. A single delix node is meant to run on each host of the network and offer a relay interface to one or more local micro-services. The delix nodes find each other via a discovery mechanism and also detect failure of connected nodes.
