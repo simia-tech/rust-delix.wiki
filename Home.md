@@ -2,3 +2,4 @@
 
 - [[Concept]]
 - [[Modules]]
+- [[Messaging Patterns]]
