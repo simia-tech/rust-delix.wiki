@@ -1,0 +1,6 @@
+# Messaging Patterns
+
+- *Request/Response* Delix nodes can register services at a certain address to the network. A request can then be performed against this address and after processing it, the service can produce a response. If multiple service are registered to the same address, the delix network will take care of distributing the request between the services.  
+First, if the HTTP relay module is active, delix requests can be performed by issuing a HTTP request against the Node's HTTP relay port. The 'Host' Header in the request will be used as the target service address. The delix response will used as the HTTP response.  
+Second, the HTTP relay configuration can also be used to specify services, that performs received delix requests as HTTP requests to configured endpoints. The received HTTP response will be used as the delix response.  
+As a result, the delix network can act as a middleman for HTTP connections. It transmits HTTP requests unmodified and is (mostly) transparent to exiting connections.
