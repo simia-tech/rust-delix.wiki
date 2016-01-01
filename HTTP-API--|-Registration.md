@@ -19,6 +19,15 @@ All POST/PUT request bodies, and all response bodies will be JSON serialized unl
 
 All request examples below are prefixed with an API version: `/api/v1/`
 
+### How messages are relayed
+
+Once a service registers with Delix it will receive messages via HTTP POST on the address, port, and path specified in the registration.  
+
+* The POST body will be the message body sent by the client.
+* The `X-Delix-Service` header will contain the logical service name related to this request
+
+Service implementations should return a normal HTTP response.  The response headers and body will be returned
+to the caller verbatim.
 
 ## Request / Reply
 
@@ -76,4 +85,3 @@ DELETE /api/v1/reg/reqrep/1b43b537-f50c-4a4f-88e5-2a37f86af9c7
   "regId": "1b43b537-f50c-4a4f-88e5-2a37f86af9c7"
 }
 ```
-
