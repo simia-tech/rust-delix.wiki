@@ -6,6 +6,8 @@ This page describes the HTTP API used to send a message to a logical service via
 
 All request examples below are prefixed with an API version: `/api/v1/`
 
+`http://localhost:8703/` is used to refer to the HTTP interface of the local Delix server.
+
 ## Request / Reply
 
 Send a message to a req/rep service.  This message will be delivered synchronously to a single process that has registered to fulfill requests for the given service name.
