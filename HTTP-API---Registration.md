@@ -1,6 +1,10 @@
 ## Overview
 
-This page describes the HTTP API between client applications and the Delix process.
+This page describes the HTTP API that service processes may use to register and deregister
+themselves from the Delix system.  Once a service has registered it will receive
+client requests until it deregisters.
+
+### Request 
 
 ### HTTP Status Codes
 
