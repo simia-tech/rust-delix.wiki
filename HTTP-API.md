@@ -25,7 +25,7 @@ Allows a client to register or deregister a request / reply HTTP service with De
 *Example*
 
 ```
-POST /api/v1/reqrep
+POST /api/v1/reg/reqrep
 {
   "service": "MyService",
   "addr": "127.0.0.1",
@@ -65,7 +65,7 @@ A 400 status will be returned if no UUID is provided on the request URL.
 *Example*
 
 ```
-DELETE /api/v1/reqrep/1b43b537-f50c-4a4f-88e5-2a37f86af9c7
+DELETE /api/v1/reg/reqrep/1b43b537-f50c-4a4f-88e5-2a37f86af9c7
 
 200 OK
 {
