@@ -22,7 +22,7 @@ Allows a client to register or deregister a request / reply HTTP service with De
 
 ### Register
 
-#### Example
+*Example*
 
 ```
 POST /api/v1/reqrep
@@ -48,7 +48,7 @@ POST /api/v1/reqrep
 | port       | Yes        | Port of HTTP endpoint |
 | path       | No         | Path of HTTP endpoint (default: /) |
 
-### Response JSON object keys
+*Response JSON object keys*
 
 |     Key    |  Purpose   |
 | ---------- | ---------- |
@@ -62,7 +62,7 @@ Deregisters a service previously registered.  UUID of registration should be pas
 This operation is idempotent.  If the given UUID is not found, a 200 status is still returned.
 A 400 status will be returned if no UUID is provided on the request URL.
 
-#### Example
+*Example*
 
 ```
 DELETE /api/v1/reqrep/1b43b537-f50c-4a4f-88e5-2a37f86af9c7
