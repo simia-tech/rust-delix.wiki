@@ -47,9 +47,7 @@ POST /api/v1/reg/reqrep
 }
 
 200 OK
-{
-  "regId": "1b43b537-f50c-4a4f-88e5-2a37f86af9c7"
-}
+[no body]
 ```
 
 *POST JSON object keys*
@@ -61,27 +59,30 @@ POST /api/v1/reg/reqrep
 | port       | Yes        | Port of HTTP endpoint |
 | path       | No         | Path of HTTP endpoint (default: /) |
 
-*Response JSON object keys*
+*Response*
 
-|     Key    |  Purpose   |
-| ---------- | ---------- |
-| regId      | UUID of registration. Used to deregister later. |
-
+Currently the response will be empty. A 200 HTTP status indicates the registration
+was successful.
 
 ### Deregister
 
-Deregisters a service previously registered.  UUID of registration should be passed on the URL.
+Deregisters a service previously registered.  The same JSON object used during Register should
+be used to deregister.
 
 This operation is idempotent.  If the given UUID is not found, a 200 status is still returned.
-A 400 status will be returned if no UUID is provided on the request URL.
+A 400 status will be returned if an invalid JSON object is provided on the request.
 
 *Example*
 
 ```
-DELETE /api/v1/reg/reqrep/1b43b537-f50c-4a4f-88e5-2a37f86af9c7
+DELETE /api/v1/reg/reqrep
+{
+  "service": "MyService",
+  "addr": "127.0.0.1",
+  "port": 3920,
+  "path": "/myapi/"
+}
 
 200 OK
-{
-  "regId": "1b43b537-f50c-4a4f-88e5-2a37f86af9c7"
-}
+[no body]
 ```
