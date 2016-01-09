@@ -69,8 +69,9 @@ was successful.
 Deregisters a service previously registered.  The same JSON object used during Register should
 be used to deregister.
 
-This operation is idempotent.  If the given UUID is not found, a 200 status is still returned.
-A 400 status will be returned if an invalid JSON object is provided on the request.
+This operation is idempotent.  If no registration matches the JSON object provided, 
+a 200 status is still returned.  A 400 status will be returned if an invalid JSON 
+object is provided on the request.
 
 *Example*
 
