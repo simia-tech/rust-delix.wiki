@@ -1,0 +1,3 @@
+# Configuration
+
+Each delix node's configuration consists of a _static_ and a _dynamic_ part. The _static_ values are placed in the configuration file and do not change at runtime. The _dynamic_ part is basically the list of services that a node provides to the network. This list is handled by the `http` relay module. Each service has a corresponding JSON file in the services-directory (configured with `services_path`) and since the list can be changed via the module's [[API]] at runtime, the delix node needs write access to the services-directory.
