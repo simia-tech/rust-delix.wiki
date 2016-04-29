@@ -3,4 +3,5 @@
 - [[Concept]]
 - [[Modules]]
 - [[Messaging Patterns]]
+- [[Configuration]]
 - [[API]]
